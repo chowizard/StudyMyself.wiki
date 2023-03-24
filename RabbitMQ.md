@@ -1,6 +1,6 @@
-h1. RabbitMQ
+# RabbitMQ
 
-h3. exchange의 타입
+### exchange의 타입
 
 - direct
 : routingKey가 일치하는 큐에 메시지 전파
@@ -15,7 +15,7 @@ h3. exchange의 타입
     
     
     
-h3. routingKey
+### routingKey
 
 - 여러 큐가 같은 routingKey를 가질 수 있음
     
